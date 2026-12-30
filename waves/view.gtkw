@@ -1,0 +1,27 @@
+[size] 1490 496
+[pos] 20 20
+*-14 71000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[timestart] 20000
+[sst_width] 1
+[signals_width] 302
+[sst_expanded] 0
+@28
+tb.clk
+@22
+tb.pc[31:0]
+@28
+tb.mem_write
+@28
+tb.mem_read
+@28
+tb.flush
+@28
+tb.commit
+@22
+tb.commit_pc[31:0]
+@28
+tb.write_rd
+@22
+tb.rd[4:0]
+@22
+tb.value[31:0]
