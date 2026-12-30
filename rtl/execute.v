@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 // Combinational execute stage. Unsupported encodings and alignment faults
 // cause a precise fail-stop response, with no write or redirect for this op.
 module execute (

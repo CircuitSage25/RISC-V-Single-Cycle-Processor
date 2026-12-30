@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module core (
     input wire clk, reset,
     output wire [31:0] pc,
